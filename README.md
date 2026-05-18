@@ -15,9 +15,9 @@
 
 - 📫 How to reach me **yug.bathla30@gmail.com**
 
-- ⚡ Fun fact **lowkey my caffiene stack is more advanced than my tech stack. **
+- ⚡ Fun fact **lowkey my caffiene stack is more advanced than my tech stack.**
 
-- 📄 Know about my experiences **[https://drive.google.com/file/d/1WlqmKO4A0cP-yHCSvjHPqwEhMH44cVuL/view?usp=sharing](https://drive.google.com/file/d/1WlqmKO4A0cP-yHCSvjHPqwEhMH44cVuL/view?usp=sharing)**
+- 📄 Know about my experiences **[resume link](https://drive.google.com/file/d/1WlqmKO4A0cP-yHCSvjHPqwEhMH44cVuL/view?usp=sharing)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
