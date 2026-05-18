@@ -2,7 +2,6 @@
 
 ### A passionate developer ? 
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=yugbathla30&label=Profile views&color=0e75b6&style=flat" alt="yugbathla30" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=yugbathla30" alt="yugbathla30" /></a> </p>
 
