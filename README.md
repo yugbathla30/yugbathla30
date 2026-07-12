@@ -2,9 +2,6 @@
 
 ### A passionate developer ? 
 
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=yugbathla30" alt="yugbathla30" /></a> </p>
-
 - 🔭 I'm currently working on **Data Structures & Algorithms,Machine Learning,deep learning. trying to research on dataset verification and watermarking**
 
 - 🌱 I'm currently learning **LangChain and LangGraphs**
