@@ -14,7 +14,7 @@
 
 - ⚡ Fun fact **lowkey my caffiene stack is more advanced than my tech stack.**
 
-- 📄 Know about my experiences **[resume link](https://drive.google.com/file/d/1WlqmKO4A0cP-yHCSvjHPqwEhMH44cVuL/view?usp=sharing)**
+- 📄 Know about my experiences **[resume link](https://drive.google.com/file/d/1yNwfFlhozyEFzXdCO1gnD2MOdB16SMCU/view?usp=sharing)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
